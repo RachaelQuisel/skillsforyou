@@ -6,52 +6,67 @@ Practical AI skills from Rachael Quisel. Take what helps, tweak it for your setu
 
 ## Available skills
 
-38 public skills. Each ZIP includes its instructions, supporting files, and license.
+53 public skills. Each ZIP includes its instructions, supporting files, and license.
 
 | Skill | What it does | Download |
 | --- | --- | --- |
-| [Airtable backup](airtable-backup-and-migrate/README.md) | Save schema, records, and attachment files locally. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/airtable-backup-and-migrate.zip) |
-| [Auto](auto/README.md) | Explain one automation from its current source. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/auto.zip) |
-| [Applicant CSV to Airtable sync](applicant-csv-to-airtable-sync/README.md) | Audit, preview, or apply supplied applicant CSVs to a configured base. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/applicant-csv-to-airtable-sync.zip) |
-| [Binti and Airtable date reconciliation](binti-airtable-date-reconciliation/README.md) | Preview differences in application dates from an authorized export. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/binti-airtable-date-reconciliation.zip) |
-| [Build sprint summary](build-sprint-summary/README.md) | Format supplied task data into a status update. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/build-sprint-summary.zip) |
-| [Client document changelog](client-doc-changelog/README.md) | Record shipped changes and their user-visible effects. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/client-doc-changelog.zip) |
-| [Client document decisions](client-doc-decisions/README.md) | Preserve decisions, reasons, and alternatives. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/client-doc-decisions.zip) |
-| [Client interface prompt documentation](client-doc-interface-prompts/README.md) | Capture exact prompts and interface iteration history. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/client-doc-interface-prompts.zip) |
-| [Client document publishing](client-doc-push/README.md) | Publish approved staged documents to GitHub. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/client-doc-push.zip) |
-| [Client user stories](client-doc-user-stories/README.md) | Describe what each role needs and why. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/client-doc-user-stories.zip) |
-| [Client vision and scope](client-doc-vision-and-scope/README.md) | Define the problem, outcome, included work, and exclusions. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/client-doc-vision-and-scope.zip) |
-| [Client documentation](client-docs/README.md) | Maintain the eight main project documents. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/client-docs.zip) |
-| [Course completion certificate](course-completion-certificate/README.md) | Generate or retrieve a certificate for one selected student. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/course-completion-certificate.zip) |
-| [Dissonance Radar](dissonance-radar/SKILL.md) | Finds evidence-backed questions missed in a conversation or across meetings. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/dissonance-radar.zip) |
-| [Education](education/README.md) | Create a detailed automation handoff for operators and engineers. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/education.zip) |
-| [Evaluation creation](eval-creation/README.md) | Define evidence-based checks for a repeated process. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/eval-creation.zip) |
-| [Execute and reconcile pain points](execute-and-reconcile-pain-points/README.md) | Connect implementation evidence to issue status updates. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/execute-and-reconcile-pain-points.zip) |
-| [Explain Code](explain-code/README.md) | Teach what code does with a mental model, diagram, example, and gotcha. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/explain-code.zip) |
-| [File naming convention](file-naming-convention/README.md) | Give project documents consistent, useful filenames. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/file-naming-convention.zip) |
-| [Five-signals PRD](five-signals-prd/README.md) | Explain requirements, estimates, design choices, and failure cases. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/five-signals-prd.zip) |
-| [Friday sprint summary](friday-sprint-summary/README.md) | Prepare or deliver configured weekly project updates. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/friday-sprint-summary.zip) |
-| [Gem Miner](gem-miner/README.md) | Collect selected conversation quotes for later review. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/gem-miner.zip) |
-| [Gmail triage](gmail-triage/README.md) | Classify mail, prepare drafts, and report decisions needed. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/gmail-triage.zip) |
-| [How-it-works document](how-it-works-doc/README.md) | Write an operating explanation with clear boundaries. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/how-it-works-doc.zip) |
-| [KPI report](kpi-report/README.md) | Turn discovery notes into a measurement plan. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/kpi-report.zip) |
-| [Meeting prep](meeting-prep/README.md) | Gather project context and open questions before a meeting. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/meeting-prep.zip) |
-| [Micro case study](micro-case-study/README.md) | Describe one verified improvement or clearly labeled planned outcome. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/micro-case-study.zip) |
-| [Mistakes](mistakes/README.md) | Review prior work and turn supported errors into corrections. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/mistakes.zip) |
-| [Normalize CSVs for Airtable](normalize-csvs-for-airtable/README.md) | Prepare inconsistent files for import and check the result. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/normalize-csvs-for-airtable.zip) |
-| [Omni prompt](omni-prompt/README.md) | Write explicit AI field and interface prompts. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/omni-prompt.zip) |
-| [Plain-English project communication](plain-english-project-communication/README.md) | Make project numbers and status understandable. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/plain-english-project-communication.zip) |
-| [Post to huddle](post-to-huddle/README.md) | Deliver an approved message to a configured Slack channel. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/post-to-huddle.zip) |
-| [Postmortem](postmortem/README.md) | Preview or send monthly reflection questions with duplicate checks. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/postmortem.zip) |
-| [Rubric](rubric/README.md) | Review a plan against explicit criteria and revise it. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/rubric.zip) |
-| [Slack Power Map](slack-power-map/README.md) | Compare team collaboration patterns using a scoped Slack sample. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/slack-power-map.zip) |
-| [Voice align](voice-align/README.md) | Rewrite for clarity while preserving the source facts. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/voice-align.zip) |
-| [Work voice](work-voice/README.md) | Draft direct, considerate messages with realistic commitments. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/work-voice.zip) |
-| [Write artifact](write-artifact/README.md) | Save an approved document as a new Airtable record. | [ZIP](https://github.com/RachaelQuisel/skillsforyou/raw/refs/heads/main/downloads/write-artifact.zip) |
+| [Airtable backup](airtable-backup-and-migrate/README.md) | Save schema, records, and attachment files locally. | [ZIP](./downloads/airtable-backup-and-migrate.zip) |
+| [Auto](auto/README.md) | Explain one automation from its current source. | [ZIP](./downloads/auto.zip) |
+| [Applicant CSV to Airtable sync](applicant-csv-to-airtable-sync/README.md) | Audit, preview, or apply supplied applicant CSVs to a configured base. | [ZIP](./downloads/applicant-csv-to-airtable-sync.zip) |
+| [Binti and Airtable date reconciliation](binti-airtable-date-reconciliation/README.md) | Preview differences in application dates from an authorized export. | [ZIP](./downloads/binti-airtable-date-reconciliation.zip) |
+| [Build sprint summary](build-sprint-summary/README.md) | Format supplied task data into a status update. | [ZIP](./downloads/build-sprint-summary.zip) |
+| [Client document changelog](client-doc-changelog/README.md) | Record shipped changes and their user-visible effects. | [ZIP](./downloads/client-doc-changelog.zip) |
+| [Client document decisions](client-doc-decisions/README.md) | Preserve decisions, reasons, and alternatives. | [ZIP](./downloads/client-doc-decisions.zip) |
+| [Client interface prompt documentation](client-doc-interface-prompts/README.md) | Capture exact prompts and interface iteration history. | [ZIP](./downloads/client-doc-interface-prompts.zip) |
+| [Client document publishing](client-doc-push/README.md) | Publish approved staged documents to GitHub. | [ZIP](./downloads/client-doc-push.zip) |
+| [Client user stories](client-doc-user-stories/README.md) | Describe what each role needs and why. | [ZIP](./downloads/client-doc-user-stories.zip) |
+| [Client vision and scope](client-doc-vision-and-scope/README.md) | Define the problem, outcome, included work, and exclusions. | [ZIP](./downloads/client-doc-vision-and-scope.zip) |
+| [Client documentation](client-docs/README.md) | Maintain the eight main project documents. | [ZIP](./downloads/client-docs.zip) |
+| [Course completion certificate](course-completion-certificate/README.md) | Generate or retrieve a certificate for one selected student. | [ZIP](./downloads/course-completion-certificate.zip) |
+| [Dissonance Radar](dissonance-radar/SKILL.md) | Finds evidence-backed questions missed in a conversation or across meetings. | [ZIP](./downloads/dissonance-radar.zip) |
+| [Education](education/README.md) | Create a detailed automation handoff for operators and engineers. | [ZIP](./downloads/education.zip) |
+| [Evaluation creation](eval-creation/README.md) | Define evidence-based checks for a repeated process. | [ZIP](./downloads/eval-creation.zip) |
+| [Execute and reconcile pain points](execute-and-reconcile-pain-points/README.md) | Connect implementation evidence to issue status updates. | [ZIP](./downloads/execute-and-reconcile-pain-points.zip) |
+| [Explain Code](explain-code/README.md) | Teach what code does with a mental model, diagram, example, and gotcha. | [ZIP](./downloads/explain-code.zip) |
+| [File naming convention](file-naming-convention/README.md) | Give project documents consistent, useful filenames. | [ZIP](./downloads/file-naming-convention.zip) |
+| [Five-signals PRD](five-signals-prd/README.md) | Explain requirements, estimates, design choices, and failure cases. | [ZIP](./downloads/five-signals-prd.zip) |
+| [Friday sprint summary](friday-sprint-summary/README.md) | Prepare or deliver configured weekly project updates. | [ZIP](./downloads/friday-sprint-summary.zip) |
+| [Gem Miner](gem-miner/README.md) | Collect selected conversation quotes for later review. | [ZIP](./downloads/gem-miner.zip) |
+| [Gmail triage](gmail-triage/README.md) | Classify mail, prepare drafts, and report decisions needed. | [ZIP](./downloads/gmail-triage.zip) |
+| [How-it-works document](how-it-works-doc/README.md) | Write an operating explanation with clear boundaries. | [ZIP](./downloads/how-it-works-doc.zip) |
+| [KPI report](kpi-report/README.md) | Turn discovery notes into a measurement plan. | [ZIP](./downloads/kpi-report.zip) |
+| [Meeting prep](meeting-prep/README.md) | Gather project context and open questions before a meeting. | [ZIP](./downloads/meeting-prep.zip) |
+| [Micro case study](micro-case-study/README.md) | Describe one verified improvement or clearly labeled planned outcome. | [ZIP](./downloads/micro-case-study.zip) |
+| [Mistakes](mistakes/README.md) | Review prior work and turn supported errors into corrections. | [ZIP](./downloads/mistakes.zip) |
+| [Normalize CSVs for Airtable](normalize-csvs-for-airtable/README.md) | Prepare inconsistent files for import and check the result. | [ZIP](./downloads/normalize-csvs-for-airtable.zip) |
+| [Omni prompt](omni-prompt/README.md) | Write explicit AI field and interface prompts. | [ZIP](./downloads/omni-prompt.zip) |
+| [Plain-English project communication](plain-english-project-communication/README.md) | Make project numbers and status understandable. | [ZIP](./downloads/plain-english-project-communication.zip) |
+| [Post to huddle](post-to-huddle/README.md) | Deliver an approved message to a configured Slack channel. | [ZIP](./downloads/post-to-huddle.zip) |
+| [Postmortem](postmortem/README.md) | Preview or send monthly reflection questions with duplicate checks. | [ZIP](./downloads/postmortem.zip) |
+| [Rubric](rubric/README.md) | Review a plan against explicit criteria and revise it. | [ZIP](./downloads/rubric.zip) |
+| [Slack Power Map](slack-power-map/README.md) | Compare team collaboration patterns using a scoped Slack sample. | [ZIP](./downloads/slack-power-map.zip) |
+| [Voice align](voice-align/README.md) | Rewrite for clarity while preserving the source facts. | [ZIP](./downloads/voice-align.zip) |
+| [Work voice](work-voice/README.md) | Draft direct, considerate messages with realistic commitments. | [ZIP](./downloads/work-voice.zip) |
+| [Write artifact](write-artifact/README.md) | Save an approved document as a new Airtable record. | [ZIP](./downloads/write-artifact.zip) |
+| [Airtable base check](airtable-base-check/README.md) | Inspect an Airtable base and flag structural problems. | [ZIP](./downloads/airtable-base-check.zip) |
+| [Airtable capacity studio](airtable-capacity-studio/README.md) | Design team workload and assignment interfaces. | [ZIP](./downloads/airtable-capacity-studio.zip) |
+| [Airtable experience lab](airtable-experience-lab/README.md) | Review Airtable interfaces from the user’s perspective. | [ZIP](./downloads/airtable-experience-lab.zip) |
+| [Airtable momentum studio](airtable-momentum-studio/README.md) | Design a daily focus and progress interface. | [ZIP](./downloads/airtable-momentum-studio.zip) |
+| [Airtable workflow scout](airtable-workflow-scout/README.md) | Map workflows and identify automation opportunities. | [ZIP](./downloads/airtable-workflow-scout.zip) |
+| [Automation briefing](automation-briefing/README.md) | Summarize changes in automation tools and AI models. | [ZIP](./downloads/automation-briefing.zip) |
+| [Automation opportunity scout](automation-opportunity-scout/README.md) | Identify repetitive work worth automating. | [ZIP](./downloads/automation-opportunity-scout.zip) |
+| [Cited research assistant](cited-research-assistant/README.md) | Research a question and cite supporting evidence. | [ZIP](./downloads/cited-research-assistant.zip) |
+| [Contact follow up tracker](contact-follow-up-tracker/README.md) | Organize contacts and identify follow-ups. | [ZIP](./downloads/contact-follow-up-tracker.zip) |
+| [Generate financial dummy data](generate-financial-dummy-data/README.md) | Create fictional grants for testing. | [ZIP](./downloads/generate-financial-dummy-data.zip) |
+| [Grill me workflow](grill-me-workflow/README.md) | Interview a workflow owner to clarify requirements. | [ZIP](./downloads/grill-me-workflow.zip) |
+| [Humanize output](humanize-output/README.md) | Edit writing for a more natural voice. | [ZIP](./downloads/humanize-output.zip) |
+| [Questions worth asking](questions-worth-asking/README.md) | Identify missed questions in conversations. | [ZIP](./downloads/questions-worth-asking.zip) |
+| [Setup weekly rewind](setup-weekly-rewind/README.md) | Configure a recurring weekly review. | [ZIP](./downloads/setup-weekly-rewind.zip) |
+| [Week in rewind](week-in-rewind/README.md) | Review the week and identify follow-ups. | [ZIP](./downloads/week-in-rewind.zip) |
 
 ## Get started
 
-1. Download a skill ZIP and extract it, or clone this repository.
+1. Extract the ZIP into a new directory or clone this repository. Keep companion folders together. If you already have a companion installed, compare versions before replacing it.
 2. Open the skill's `SKILL.md`. Keep its supporting folders with it.
 3. Use your assistant's supported skill installation or import process. If you're using an ordinary chat, attach `SKILL.md` and the relevant reference files along with your input.
 4. Ask for the skill by name and give it the material to work with.
@@ -108,9 +123,9 @@ Each top-level skill folder contains `SKILL.md`. The new portfolio skills also i
 
 `downloads/` contains installable ZIPs. Run `python3 scripts/package_skills.py` to rebuild them. The skill folders are the source of truth.
 
-## Public versions
+## Canonical sources
 
-These are portable adaptations of working skills. They exclude private client data, local account mappings, personal conversation examples, and inherited sending permissions.
+Edit migrated skills here. Generate downloads here and verify each plugin separately before updating its listing. They exclude private client data, local account mappings, personal conversation examples, and inherited sending permissions.
 
 - Work voice and Course completion certificate have neutral public names.
 - Voice align edits text without the private installation’s external logging or notification steps.

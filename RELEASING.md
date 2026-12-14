@@ -15,3 +15,11 @@ The registry is the version authority. Each plugin and its bundled skills use th
 7. Update the existing public catalog record. Keep its ID, notes, icons, aliases, and publication evidence. Put platform versions inside that record. Never publish private skill bodies or mark a blocked check as current.
 
 This repository's check covers local files. ChatGPT uploads, Claude reviews, and catalog deployment need their own verification. If a destination cannot be updated, record the exact pending step. Do not claim that all destinations are synchronized.
+
+## Add or update a skill
+
+Use this repository for all edits to migrated skills. Keep one folder per name and preserve its license and author notices. For new skills, add the folder, guide, README table row and registry entry together. Use the folder name as the frontmatter name. Declare any sibling folders needed for installation in DEPENDENCIES in scripts/package_skills.py.
+
+For an update, change the existing folder and bump its release version. After release_sync.py --write, run python3 scripts/package_skills.py and python3 scripts/check_catalog.py. Test the extracted download on fictional inputs. Inspect the full diff for sensitive data and incompatible licenses. Automated checks only recognize common patterns.
+
+Publish package copies from the reviewed commit. Preserve existing plugin IDs and install paths. If a downstream copy changed independently, stop and review its diff before refreshing it. Never sync it back over the canonical folder.

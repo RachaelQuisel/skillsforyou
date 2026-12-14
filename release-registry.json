@@ -11,6 +11,41 @@
       "guide": "airtable-backup-and-migrate/README.md"
     },
     {
+      "path": "airtable-base-check/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "7a70f0806b41d0bc499b635d2d0eb8f680be3e833554e16c887a5863e238c3ac",
+      "source": "airtable-base-check/SKILL.md",
+      "guide": "airtable-base-check/README.md"
+    },
+    {
+      "path": "airtable-capacity-studio/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "160ed5e75591dd7da41900aff9f201368f33fa7571ea60b7abb29609405235af",
+      "source": "airtable-capacity-studio/SKILL.md",
+      "guide": "airtable-capacity-studio/README.md"
+    },
+    {
+      "path": "airtable-experience-lab/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "89740a77a17cf370d5f99ac9145b34b3578d1afbda67796bb7fd794193e28e63",
+      "source": "airtable-experience-lab/SKILL.md",
+      "guide": "airtable-experience-lab/README.md"
+    },
+    {
+      "path": "airtable-momentum-studio/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "628f6580596c15cb666130c335e2f4916888fb3bdf3906a5063cbd875e5d6ae3",
+      "source": "airtable-momentum-studio/SKILL.md",
+      "guide": "airtable-momentum-studio/README.md"
+    },
+    {
+      "path": "airtable-workflow-scout/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "79fa7249eaf18435572d6804ebfb0f80018745a5555403ed267e3fc263557da1",
+      "source": "airtable-workflow-scout/SKILL.md",
+      "guide": "airtable-workflow-scout/README.md"
+    },
+    {
       "path": "applicant-csv-to-airtable-sync/SKILL.md",
       "version": "1.0.1",
       "sha256": "9c33f78c8cf0979210c5496b39b181c0d67b73da9bbc59f24307fdeacfebe962",
@@ -25,6 +60,20 @@
       "guide": "auto/README.md"
     },
     {
+      "path": "automation-briefing/SKILL.md",
+      "version": "1.0.5",
+      "sha256": "42e5f346dfa0d065434b7790e88113c39e9d0bad6c987cda6cfaa6669c585e95",
+      "source": "automation-briefing/SKILL.md",
+      "guide": "automation-briefing/README.md"
+    },
+    {
+      "path": "automation-opportunity-scout/SKILL.md",
+      "version": "1.0.5",
+      "sha256": "1f11d7005df37a4a0f7bec4a6cba414e5dd4f4c4a4c6bf42c5b91d538aa5a47a",
+      "source": "automation-opportunity-scout/SKILL.md",
+      "guide": "automation-opportunity-scout/README.md"
+    },
+    {
       "path": "binti-airtable-date-reconciliation/SKILL.md",
       "version": "1.0.0",
       "sha256": "04cd97f041f0fd3e97f0d10e5680bc42a7368bd261d17613118cd531464b0429",
@@ -37,6 +86,13 @@
       "sha256": "9ccac0dba8a2baeb2e8f20cca42dfb3708071d0a2bf6f91abb0bced243f95330",
       "source": "build-sprint-summary/SKILL.md",
       "guide": "build-sprint-summary/README.md"
+    },
+    {
+      "path": "cited-research-assistant/SKILL.md",
+      "version": "1.0.4",
+      "sha256": "6a6371881c523b2f1a394191d1f02a18200a7297386ae1c0dbdda749e4c9843d",
+      "source": "cited-research-assistant/SKILL.md",
+      "guide": "cited-research-assistant/README.md"
     },
     {
       "path": "client-doc-changelog/SKILL.md",
@@ -88,6 +144,13 @@
       "guide": "client-docs/README.md"
     },
     {
+      "path": "contact-follow-up-tracker/SKILL.md",
+      "version": "1.0.4",
+      "sha256": "394ef9519ff483a4ef172687893aae1cc3a6adbfbc95c38e08ed01675c65c2b2",
+      "source": "contact-follow-up-tracker/SKILL.md",
+      "guide": "contact-follow-up-tracker/README.md"
+    },
+    {
       "path": "course-completion-certificate/SKILL.md",
       "version": "1.0.1",
       "sha256": "0ec51696465e87c2691ec5f698e095839b816c2f59a4c133fb6fc4d1c74f697e",
@@ -110,8 +173,8 @@
     },
     {
       "path": "eval-creation/SKILL.md",
-      "version": "1.0.1",
-      "sha256": "2f14c1c8596c9b92b60ffd1c12c13fcdc90b941cb713a3a6ff2dec15a93c1bc1",
+      "version": "1.0.5",
+      "sha256": "cc3e7c0e576336dc423b5806a845214a2cbda68bf486be2765ee896687fde3ac",
       "source": "eval-creation/SKILL.md",
       "guide": "eval-creation/README.md"
     },
@@ -158,6 +221,13 @@
       "guide": "gem-miner/README.md"
     },
     {
+      "path": "generate-financial-dummy-data/SKILL.md",
+      "version": "1.1.4",
+      "sha256": "b81fc420d351aef9360d5ce72d1eec5d9b675fc9ea70df8a8cdf93269e6c4e62",
+      "source": "generate-financial-dummy-data/SKILL.md",
+      "guide": "generate-financial-dummy-data/README.md"
+    },
+    {
       "path": "gmail-triage/SKILL.md",
       "version": "1.0.1",
       "sha256": "05d3c8d6854bceae3d7c057ac741cfd508c5210419c24b07873bbf492a3818a2",
@@ -165,11 +235,25 @@
       "guide": "gmail-triage/README.md"
     },
     {
+      "path": "grill-me-workflow/SKILL.md",
+      "version": "1.0.5",
+      "sha256": "1ea3de1aa73333143b72e44337582265ec33c78041a1bd75992385f353c56865",
+      "source": "grill-me-workflow/SKILL.md",
+      "guide": "grill-me-workflow/README.md"
+    },
+    {
       "path": "how-it-works-doc/SKILL.md",
       "version": "1.0.1",
       "sha256": "969bf0afc44286c14bc7131b49eb34d708e000d28cc54f937511cf555ddb9500",
       "source": "how-it-works-doc/SKILL.md",
       "guide": "how-it-works-doc/README.md"
+    },
+    {
+      "path": "humanize-output/SKILL.md",
+      "version": "1.0.4",
+      "sha256": "b2689a4659f53832460920d01af67db3103fdd23f5bd9e1ab28a5b4d0f225ba5",
+      "source": "humanize-output/SKILL.md",
+      "guide": "humanize-output/README.md"
     },
     {
       "path": "kpi-report/SKILL.md",
@@ -235,11 +319,25 @@
       "guide": "postmortem/README.md"
     },
     {
+      "path": "questions-worth-asking/SKILL.md",
+      "version": "1.2.5",
+      "sha256": "1b053682d097a657ef75cbab69c8f6fadbcf48a0783ad0c58f9e30cad1778f2d",
+      "source": "questions-worth-asking/SKILL.md",
+      "guide": "questions-worth-asking/README.md"
+    },
+    {
       "path": "rubric/SKILL.md",
       "version": "1.0.1",
       "sha256": "1d33b202ac437ef2b77c937946ac1ae979a2626a1fb5d4ad86c23d7e441f6b9f",
       "source": "rubric/SKILL.md",
       "guide": "rubric/README.md"
+    },
+    {
+      "path": "setup-weekly-rewind/SKILL.md",
+      "version": "3.1.5",
+      "sha256": "f1dfae2dac8112afde2c08dcca71367f5f7eedc23b6e23b1030de72e4fe55c4d",
+      "source": "setup-weekly-rewind/SKILL.md",
+      "guide": "setup-weekly-rewind/README.md"
     },
     {
       "path": "slack-power-map/SKILL.md",
@@ -254,6 +352,13 @@
       "sha256": "ac432822be97ff3ec3bbd87e7b2c87b10f93aced63b37a03b29b82aa91bfa2b3",
       "source": "voice-align/SKILL.md",
       "guide": "voice-align/README.md"
+    },
+    {
+      "path": "week-in-rewind/SKILL.md",
+      "version": "3.1.5",
+      "sha256": "7e7507d5d75c9bf7bddcc66351eabd0d736023c41bc2ae576ef15db328e32a99",
+      "source": "week-in-rewind/SKILL.md",
+      "guide": "week-in-rewind/README.md"
     },
     {
       "path": "work-voice/SKILL.md",
