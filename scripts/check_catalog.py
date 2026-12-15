@@ -22,7 +22,7 @@ names, bodies = set(), set()
 private = re.compile(
     r"/Users/[\w.-]+/|\b(?:app|tbl|rec|fld|viw)[A-Za-z0-9]{14}\b|"
     r"\b(?:gh[pousr]_|sk-|xox[bap]-)[\w-]{20,}|BEGIN [A-Z ]*PRIVATE KEY|"
-    r"hooks\.slack\.com/services/\w+|[\w.+-]+@[\w.-]+\.\w+"
+    r"hooks\.slack\.com/services/\w+|[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}\b"
 )
 for entry in registry:
     path = ROOT / entry["path"]
