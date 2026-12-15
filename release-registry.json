@@ -382,6 +382,13 @@
       "guide": "slack-power-map/README.md"
     },
     {
+      "path": "verify-before-claiming/SKILL.md",
+      "version": "1.0.0",
+      "sha256": "c81d75371ff9b6c54d737f0f45e7cd83650c3b161edbb314bb7e7e85f1d98aec",
+      "source": "verify-before-claiming/SKILL.md",
+      "guide": "verify-before-claiming/README.md"
+    },
+    {
       "path": "voice-align/SKILL.md",
       "version": "1.0.1",
       "sha256": "ac432822be97ff3ec3bbd87e7b2c87b10f93aced63b37a03b29b82aa91bfa2b3",

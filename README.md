@@ -6,7 +6,7 @@ Practical AI skills from Rachael Quisel. Take what helps, tweak it for your setu
 
 ## Available skills
 
-58 public skills. Each ZIP includes its instructions, supporting files, and license.
+59 public skills. Each ZIP includes its instructions, supporting files, and license.
 
 | Skill | What it does | Download |
 | --- | --- | --- |
@@ -45,6 +45,7 @@ Practical AI skills from Rachael Quisel. Take what helps, tweak it for your setu
 | [Postmortem](postmortem/README.md) | Preview or send monthly reflection questions with duplicate checks. | [ZIP](./downloads/postmortem.zip) |
 | [Rubric](rubric/README.md) | Review a plan against explicit criteria and revise it. | [ZIP](./downloads/rubric.zip) |
 | [Slack Power Map](slack-power-map/README.md) | Compare team collaboration patterns using a scoped Slack sample. | [ZIP](./downloads/slack-power-map.zip) |
+| [Verify Before Claiming](verify-before-claiming/README.md) | Flag factual claims in a draft and identify the checks they need. | [ZIP](./downloads/verify-before-claiming.zip) |
 | [Voice align](voice-align/README.md) | Rewrite for clarity while preserving the source facts. | [ZIP](./downloads/voice-align.zip) |
 | [Work voice](work-voice/README.md) | Draft direct, considerate messages with realistic commitments. | [ZIP](./downloads/work-voice.zip) |
 | [Write artifact](write-artifact/README.md) | Save an approved document as a new Airtable record. | [ZIP](./downloads/write-artifact.zip) |
