@@ -39,6 +39,13 @@
       "guide": "airtable-momentum-studio/README.md"
     },
     {
+      "path": "airtable-omni-refiner/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "09891f6ae00f8b516c89e89de5efdb36568c0eb689f10a14c3e1b92b9105ff3e",
+      "source": "airtable-omni-refiner/SKILL.md",
+      "guide": "airtable-omni-refiner/README.md"
+    },
+    {
       "path": "airtable-workflow-scout/SKILL.md",
       "version": "1.0.1",
       "sha256": "79fa7249eaf18435572d6804ebfb0f80018745a5555403ed267e3fc263557da1",
@@ -60,11 +67,25 @@
       "guide": "auto/README.md"
     },
     {
+      "path": "automate-notification-to-teams/SKILL.md",
+      "version": "2.0.6",
+      "sha256": "a2ffe35dcdf273ac071e7a4908fac37e11a0fd9e4086450faf460b7bcfc7eaa5",
+      "source": "automate-notification-to-teams/SKILL.md",
+      "guide": "automate-notification-to-teams/README.md"
+    },
+    {
       "path": "automation-briefing/SKILL.md",
       "version": "1.0.5",
       "sha256": "42e5f346dfa0d065434b7790e88113c39e9d0bad6c987cda6cfaa6669c585e95",
       "source": "automation-briefing/SKILL.md",
       "guide": "automation-briefing/README.md"
+    },
+    {
+      "path": "automation-message-writer/SKILL.md",
+      "version": "1.0.5",
+      "sha256": "9e741308856ee5b63eee60f020d7a71e057d3358213737efa3385ac1959e5481",
+      "source": "automation-message-writer/SKILL.md",
+      "guide": "automation-message-writer/README.md"
     },
     {
       "path": "automation-opportunity-scout/SKILL.md",
@@ -317,6 +338,20 @@
       "sha256": "91bf3958032804214d4003efb4b4d92b53a0fd1bb1dde2391d5691914e69ca9c",
       "source": "postmortem/SKILL.md",
       "guide": "postmortem/README.md"
+    },
+    {
+      "path": "product-manager/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "22825ab2d2c6a9b10c3e7cb194c4cb7b62355c225eb9318d757d1a815e4879af",
+      "source": "product-manager/SKILL.md",
+      "guide": "product-manager/README.md"
+    },
+    {
+      "path": "proper-grammar/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "d27037ca0d4f986ef9b560c7a0d86829b6670291a3d4b8770ef216de17a31900",
+      "source": "proper-grammar/SKILL.md",
+      "guide": "proper-grammar/README.md"
     },
     {
       "path": "questions-worth-asking/SKILL.md",

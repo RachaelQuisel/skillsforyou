@@ -6,7 +6,7 @@ Practical AI skills from Rachael Quisel. Take what helps, tweak it for your setu
 
 ## Available skills
 
-53 public skills. Each ZIP includes its instructions, supporting files, and license.
+58 public skills. Each ZIP includes its instructions, supporting files, and license.
 
 | Skill | What it does | Download |
 | --- | --- | --- |
@@ -63,6 +63,11 @@ Practical AI skills from Rachael Quisel. Take what helps, tweak it for your setu
 | [Questions worth asking](questions-worth-asking/README.md) | Identify missed questions in conversations. | [ZIP](./downloads/questions-worth-asking.zip) |
 | [Setup weekly rewind](setup-weekly-rewind/README.md) | Configure a recurring weekly review. | [ZIP](./downloads/setup-weekly-rewind.zip) |
 | [Week in rewind](week-in-rewind/README.md) | Review the week and identify follow-ups. | [ZIP](./downloads/week-in-rewind.zip) |
+| [Airtable Omni Refiner](airtable-omni-refiner/README.md) | Refine an existing Airtable interface and verify the handoff. | [ZIP](./downloads/airtable-omni-refiner.zip) |
+| [Automate Notification to Teams](automate-notification-to-teams/README.md) | Set up Microsoft Teams notifications. | [ZIP](./downloads/automate-notification-to-teams.zip) |
+| [Automation Message Writer](automation-message-writer/README.md) | Write clear messages about automation results. | [ZIP](./downloads/automation-message-writer.zip) |
+| [Product Manager](product-manager/README.md) | Review a product decision and identify the next step. | [ZIP](./downloads/product-manager.zip) |
+| [Proper Grammar](proper-grammar/README.md) | Fix misplaced commas in compound predicates. | [ZIP](./downloads/proper-grammar.zip) |
 
 ## Get started
 
