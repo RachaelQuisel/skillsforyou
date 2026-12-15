@@ -15,3 +15,4 @@ jobs:
         with:
           python-version: '3.12'
       - run: python3 scripts/release_sync.py --check-base HEAD^
+      - run: python3 scripts/check_catalog.py
